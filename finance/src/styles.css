@@ -1,0 +1,244 @@
+/* GENERAL STYLING */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+}
+
+.app {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: background 0.3s, color 0.3s;
+}
+
+h1, h2 {
+  text-align: center;
+  color: #222;
+}
+
+/* DARK MODE */
+.dark-mode {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+.dark-mode .summary div,
+.dark-mode .transaction-list li,
+.dark-mode .transaction-form input,
+.dark-mode .transaction-form select {
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+  border: 1px solid #555;
+}
+
+.dark-mode .transaction-form button,
+.dark-mode .export-btn {
+  background-color: #0088FE;
+  color: #fff;
+}
+
+.dark-toggle {
+  text-align: right;
+  margin-bottom: 10px;
+}
+
+.dark-toggle input {
+  margin-right: 5px;
+}
+
+/* SUMMARY CARDS */
+.summary {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.summary div {
+  flex: 1 1 30%;
+  background: #f0f4f8;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  transition: background 0.3s, color 0.3s;
+}
+
+.summary div h3 {
+  margin: 10px 0 0;
+}
+
+/* TRANSACTION FORM */
+.transaction-form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+
+.transaction-form input,
+.transaction-form select {
+  flex: 1 1 20%;
+  padding: 10px;
+  margin: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: border 0.3s;
+}
+
+.transaction-form input:focus,
+.transaction-form select:focus {
+  border-color: #0088FE;
+  outline: none;
+}
+
+.transaction-form button {
+  flex: 1 1 15%;
+  padding: 10px;
+  margin: 5px;
+  border-radius: 8px;
+  background-color: #0088FE;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.transaction-form button:hover {
+  background-color: #005bb5;
+}
+
+/* EXPORT BUTTON */
+.export-btn {
+  padding: 10px 20px;
+  background-color: #00C49F;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 15px;
+  transition: background 0.3s;
+}
+
+.export-btn:hover {
+  background-color: #00966b;
+}
+
+/* FILTERS */
+.filters {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.filters label {
+  margin: 5px;
+}
+
+/* TRANSACTION LIST */
+.transaction-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.transaction-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.03);
+  transition: background 0.3s, color 0.3s;
+  flex-wrap: wrap;
+}
+
+.transaction-list li.income {
+  border-left: 6px solid #00C49F;
+}
+
+.transaction-list li.expense {
+  border-left: 6px solid #FF8042;
+}
+
+.transaction-list button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #FF4C4C;
+  color: white;
+  cursor: pointer;
+  margin-left: 5px;
+  transition: background 0.3s;
+}
+
+.transaction-list button:hover {
+  background-color: #cc0000;
+}
+
+/* CHARTS */
+.chart-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 30px 0;
+}
+
+.chart-container h2 {
+  margin-top: 25px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.chart-container svg {
+  max-width: 100%;
+  height: auto;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .summary div, .transaction-form input, .transaction-form select, .transaction-form button {
+    flex: 1 1 100%;
+  }
+
+  .transaction-list li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .filters {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  h1, h2 {
+    font-size: 1.2rem;
+  }
+}
+
+.back-btn {
+  padding: 10px 20px;
+  background-color: #0088FE;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background 0.3s;
+}
+
+.back-btn:hover {
+  background-color: #005bb5;
+}
+
